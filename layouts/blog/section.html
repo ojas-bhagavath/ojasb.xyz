@@ -1,8 +1,30 @@
 {{ define "main" }}
+    <h1
+        class="mt-10 mb-4 rounded-xs border-b-1 border-dotted pb-1.5 text-[2rem] font-bold">
+        {{ .Title }}
+    </h1>
+
     {{ .Content }}
-    {{ range .Pages }}
-        <h2 class="text-mauve mt-10 mb-3 text-[1.5rem] font-bold">
-            <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
-        </h2>
+
+    {{ range .Site.Taxonomies.categories }}
+        {{ $posts := where .Pages "Type" "blog" }}
+
+        {{ if $posts }}
+            <section class="mt-10">
+                <h2 class="mb-4 text-[1.5rem] font-bold">
+                    {{ .Page.Title }}
+                </h2>
+
+                <div class="space-y-2">
+                    {{ range $posts }}
+                        <a
+                            href="{{ .RelPermalink }}"
+                            class="hover:text-blue block">
+                            {{ .LinkTitle }}
+                        </a>
+                    {{ end }}
+                </div>
+            </section>
+        {{ end }}
     {{ end }}
 {{ end }}

@@ -1,0 +1,17 @@
+<div
+    class="group relative flex cursor-pointer flex-col items-center gap-[10px]">
+    <span
+        class="group-hover:ease=[cubic-bezier(0.42, 0, 0.44, 1.68)] absolute m-[10px] h-[42px] cursor-text rounded-[50vh] bg-[{{ .Params.color }}] text-[0px] whitespace-nowrap text-white opacity-0 transition-[font-size] transition-all duration-300 ease-[cubic-bezier(0.42,0,0.44,1.68)] select-text group-hover:translate-y-[-60px] group-hover:pr-[8px] group-hover:pl-[8px] group-hover:text-lg group-hover:leading-[42px] group-hover:opacity-100"
+        >{{ .Params.username }}</span
+    >
+    <a
+        target="_blank"
+        href="{{ .URL }}"
+        title="{{ .Title }}"
+        data-username="{{ .Params.username }}"
+        class="bg-text before:content-[' '] fill-base flex size-[48px] shrink-0 flex-row items-center justify-center rounded-[24px] group-hover:bg-[{{ .Params.color }}] group-hover:fill-white before:absolute before:-top-[8px] before:h-[32px] before:w-[48px] before:opacity-0">
+        <div class="size-[32px]">
+            {{ partial (print .Pre) . }}
+        </div>
+    </a>
+</div>

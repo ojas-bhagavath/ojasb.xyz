@@ -1,5 +1,3 @@
----
-type: "gallery"
-draft: false
-weight: 25
----
++++
+weight = 25
++++

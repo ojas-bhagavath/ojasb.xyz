@@ -1,16 +1,28 @@
 {{ define "main" }}
+    <h1
+        class="mt-10 mb-4 rounded-xs border-b-1 border-dotted pb-1.5 text-[2rem] font-bold">
+        {{ .Title }}
+    </h1>
+
     {{ .Content }}
+
+
     <div class="mt-10 flex flex-wrap justify-center gap-4">
         {{ range .Pages.ByWeight.Reverse }}
-            {{ $thumbnail:=index (.Resources.ByType "image") 0 }}
-            {{ $thumbnail:=$thumbnail.Resize "x300 webp q80" }}
-            <a href="{{ .RelPermalink }}" title="{{ .Title }}">
-                <img
-                    src="{{ $thumbnail.RelPermalink }}"
-                    loading="lazy"
-                    alt="{{ .Description }}"
-                    class="rounded-xl" />
-            </a>
+            {{ $page := . }}
+
+            {{ with index (.Resources.ByType "image") 0 }}
+                {{ $thumbnail := .Resize "x300 webp q80" }}
+
+
+                <a href="{{ $page.RelPermalink }}" title="{{ $page.Title }}">
+                    <img
+                        src="{{ $thumbnail.RelPermalink }}"
+                        alt="{{ $page.Title }}"
+                        loading="lazy"
+                        class="rounded-xl transition-opacity duration-200 hover:opacity-80" />
+                </a>
+            {{ end }}
         {{ end }}
     </div>
 {{ end }}

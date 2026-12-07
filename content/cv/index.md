@@ -1,12 +1,10 @@
----
-date: "2025-09-11T23:16:11-05:00"
-title: "CV"
-draft: false
-description: "The curriculum vitae of Ojas Bhagavath, a PhD student in Mathematics at University of Oklahoma."
-type: "cv"
-menu: "main"
-weight: 10
----
++++
+title = "CV"
+description = "The curriculum vitae of Ojas Bhagavath, a PhD student in Mathematics at University of Oklahoma."
+[menus.main]
+name = "CV"
+weight = 40
++++
 
 # Education
 
@@ -46,10 +44,13 @@ Department of Mathematics, IIT Gandhinagar.
 ### [The Formalization of Mathematics: An Introduction to Lean 4](https://math.ou.edu/events/talks?4588), Spring 2026
 OU Math Fest, University of Oklahoma.
 
-### [How To Count What You Can't See?](https://math.ou.edu/mathcircle/schedule.html), Spring 2026
+### [How to Count What You Can't See?](https://math.ou.edu/mathcircle/schedule.html), Spring 2026
 Norman Math Circle, University of Oklahoma. A mathematical outreach program for middle school students.
 
 # Conferences, Workshops & Schools
+
+### [Category Theory 2026](https://ct2026.com/), Summer 2026
+Johns Hopkins University, Baltimore, MD, United States.
 
 ### [Texas Geometry and Topology Conference](https://faculty.tcu.edu/gfriedman/tgtc2026/), Spring 2026
 Texas Christian University, Fort Worth, TX, United States.
@@ -69,7 +70,7 @@ IIT Gandhinagar, India.
 ### [Annual Foundation School (AFS) II](https://www.atmschools.org/school/2024/AFS-II/afs-ii-bhopal/speakers-and-syllabus), Summer 2024
 IISER Bhopal, India.
 
-### [Frontier Symposium in Mathematics](https://conference.iisertvm.ac.in/fsmath2023/), Winter 2023
+### [Frontier Symposium in Mathematics](https://maths.iisertvm.ac.in/story/read/conferences-frontier-symposium-in-mathematics-2023), Winter 2023
 IISER Thiruvananthapuram, India.
 
 # Scholastic Achievements
@@ -90,6 +91,6 @@ IISER Thiruvananthapuram, India.
 ### Languages:
 - English (Fluent), Kannada (Native), Tulu (Native), Hindi (Conversational).
 ### Technical:
-- Programming: Lean, Python, Lua, Javascript.
+- Programming: Lean, Python, Lua, JavaScript.
 - Markup: Typst, LaTeX, HTML, Markdown.
 - Other: Comfortable with Git version control, UNIX-like workflow, and Shell scripting.

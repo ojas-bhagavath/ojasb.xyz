@@ -1,5 +1,0 @@
-{{ $themeSwitch := resources.Get "scripts/theme-switch.js" | js.Build (dict "minify" true) | fingerprint }}
-<script
-    src="{{ $themeSwitch.RelPermalink }}"
-    integrity="{{ $themeSwitch.Data.Integrity }}"
-    defer></script>

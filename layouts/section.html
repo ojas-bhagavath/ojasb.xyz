@@ -1,6 +1,8 @@
 {{ define "main" }}
+    <h1
+        class="mt-10 mb-4 rounded-xs border-b-1 border-dotted pb-1.5 text-[2rem] font-bold">
+        {{ .Title }}
+    </h1>
+
     {{ .Content }}
-    {{ range .Pages }}
-        <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
-    {{ end }}
 {{ end }}

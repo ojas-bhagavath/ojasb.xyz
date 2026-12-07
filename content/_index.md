@@ -1,9 +1,7 @@
----
-title: 'Ojas Bhagavath'
-date: '2025-09-12T23:12:47-05:00'
-draft: false
-description:
----
++++
+title = "Ojas Bhagavath"
+description = "Personal webpage of Ojas Bhagavath, a Math PhD student at the University of Oklahoma."
++++
 
 > What am I in the eyes of most people?
 {quotee="Vincent van Gogh" link="https://en.wikipedia.org/wiki/Vincent_van_Gogh"}

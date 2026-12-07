@@ -8,16 +8,16 @@
     --color-base: #1e1e2e;
     --color-overlay: #6c7086;
     --color-text: #cdd6f4;
-    --color-mauve: #cba6f7;
-    --color-red: #f38ba8;
-    --color-blue: #89b4fa;
+    --color-mauve: #bb9af7;
+    --color-red: #f7768e;
+    --color-blue: #7aa2f7;
     --font-serif: "Source Serif 4";
     --font-sans: "Source Sans 3";
 }
 
 .light {
     --color-base: #eff1f5;
-    --color-overlay: #9ca0b0;
+    --color-overlay: #bcc0cc;
     --color-text: #4c4f69;
     --color-mauve: #8839ef;
     --color-red: #d20f39;

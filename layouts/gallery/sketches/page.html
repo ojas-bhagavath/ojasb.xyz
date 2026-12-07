@@ -1,0 +1,72 @@
+{{ define "main" }}
+    <nav class="mb-6 flex justify-center gap-4">
+        {{ with .PrevInSection }}
+            <a
+                href="{{ .RelPermalink }}"
+                title="Previous image"
+                aria-label="Previous image"
+                class="text-text hover:bg-mauve flex size-[32px] items-center justify-center rounded-md hover:text-base">
+                {{ partial "svg/arrow_left.svg" $ }}
+            </a>
+        {{ else }}
+            <span
+                class="text-overlay flex size-[32px] items-center justify-center rounded-md">
+                {{ partial "svg/arrow_left.svg" $ }}
+            </span>
+        {{ end }}
+
+
+        <a
+            href="{{ .Parent.RelPermalink }}"
+            title="Back to gallery"
+            aria-label="Back to gallery"
+            class="text-text hover:bg-mauve flex size-[32px] items-center justify-center rounded-md hover:text-base">
+            {{ partial "svg/undo.svg" . }}
+        </a>
+
+        {{ with index (.Resources.ByType "image") 0 }}
+            <a
+                href="{{ .RelPermalink }}"
+                download
+                title="Download sketch"
+                aria-label="Download sketch"
+                class="text-text hover:bg-mauve flex size-[32px] items-center justify-center rounded-md hover:text-base">
+                {{ partial "svg/download.svg" $ }}
+            </a>
+        {{ end }}
+
+        {{ with .NextInSection }}
+            <a
+                href="{{ .RelPermalink }}"
+                title="Next image"
+                aria-label="Next image"
+                class="text-text hover:bg-mauve flex size-[32px] items-center justify-center rounded-md hover:text-base">
+                {{ partial "svg/arrow_right.svg" $ }}
+            </a>
+        {{ else }}
+            <span
+                class="text-overlay flex size-[32px] items-center justify-center rounded-md">
+                {{ partial "svg/arrow_right.svg" $ }}
+            </span>
+        {{ end }}
+    </nav>
+
+    {{ with index (.Resources.ByType "image") 0 }}
+        <div class="flex justify-center">
+            <img
+                src="{{ .RelPermalink }}"
+                alt="{{ $.Title }}"
+                class="max-h-[75vh] max-w-full object-contain" />
+        </div>
+    {{ end }}
+
+    {{ with resources.Get "scripts/gallery-navigation.js" }}
+        {{ with . | minify | fingerprint }}
+            <script
+                src="{{ .RelPermalink }}"
+                integrity="{{ .Data.Integrity }}"
+                crossorigin="anonymous"
+                defer></script>
+        {{ end }}
+    {{ end }}
+{{ end }}

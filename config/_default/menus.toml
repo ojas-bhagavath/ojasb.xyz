@@ -1,0 +1,143 @@
+[menus]
+[[menus.contact]]
+name = "email"
+title = "Email"
+url = "mailto:hi@ojasb.xyz"
+pre = "logos/gmail.svg"
+weight = 1
+
+[[menus.contact.params]]
+username = "hi@ojasb.xyz"
+
+[[menus.contact.params]]
+color = "#EA4335"
+
+[[menus.contact]]
+name = "telegram"
+title = "Telegram"
+url = "https://t.me/ojasbhagavath"
+pre = "logos/telegram.svg"
+weight = 2
+
+[[menus.contact.params]]
+username = "@ojasbhagavath"
+
+[[menus.contact.params]]
+color = "#26A5E4"
+
+[[menus.contact]]
+name = "discord"
+title = "Discord"
+url = "https://discord.com/users/757208743988428901"
+pre = "logos/discord.svg"
+weight = 3
+
+[[menus.contact.params]]
+username = "Ojas#4523"
+
+[[menus.contact.params]]
+color = "#5865F2"
+
+[[menus.connect]]
+name = "github"
+title = "GitHub"
+url = "https://github.com/ojas-bhagavath"
+pre = "logos/github.svg"
+weight = 1
+
+[[menus.connect.params]]
+username = "ojas-bhagavath"
+
+[[menus.connect.params]]
+color = "#181717"
+
+[[menus.connect]]
+name = "linkedin"
+title = "LinkedIn"
+url = "https://www.linkedin.com/in/ojas-bhagavath/"
+pre = "logos/linkedin.svg"
+weight = 2
+
+[[menus.connect.params]]
+username = "ojas-bhagavath"
+
+[[menus.connect.params]]
+color = "#0A66C2"
+
+[[menus.connect]]
+name = "stackexchange"
+title = "Math Stack Exchange"
+url = "https://math.stackexchange.com/users/774120/ojas-bhagavath"
+pre = "logos/stackexchange.svg"
+weight = 3
+
+[[menus.connect.params]]
+username = "ojas-bhagavath"
+
+[[menus.connect.params]]
+color = "#1E5397"
+
+[[menus.connect]]
+name = "goodreads"
+title = "Goodreads"
+url = "https://goodreads.com/ojasb/"
+pre = "logos/goodreads.svg"
+weight = 4
+
+[[menus.connect.params]]
+username = "ojasb"
+
+[[menus.connect.params]]
+color = "#1E1914"
+
+[[menus.connect]]
+name = "letterboxd"
+title = "Letterboxd"
+url = "https://letterboxd.com/ojas_bhagavath/"
+pre = "logos/letterboxd.svg"
+weight = 5
+
+[[menus.connect.params]]
+username = "ojas_bhagavath"
+
+[[menus.connect.params]]
+color = "#202830"
+
+[[menus.connect]]
+name = "instagram"
+title = "Instagram"
+url = "https://www.instagram.com/ojas.bhagavath/"
+pre = "logos/instagram.svg"
+weight = 6
+
+[[menus.connect.params]]
+username = "ojas.bhagavath"
+
+[[menus.connect.params]]
+color = "#FF0069"
+
+[[menus.connect]]
+name = "monkeytype"
+title = "monkeytype"
+url = "https://monkeytype.com/profile/ojas-bhagavath"
+pre = "logos/monkeytype.svg"
+weight = 7
+
+[[menus.connect.params]]
+username = "ojas-bhagavath"
+
+[[menus.connect.params]]
+color = "#E2B714"
+
+[[menus.connect]]
+name = "pinterest"
+title = "Pinterest"
+url = "https://pin.it/4i6Q7SAod"
+pre = "logos/pinterest.svg"
+weight = 8
+
+[[menus.connect.params]]
+username = "obhagavath"
+
+[[menus.connect.params]]
+color = "#BD081C"

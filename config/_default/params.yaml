@@ -1,6 +1,0 @@
-author: "Ojas Bhagavath"
-description: "Personal webpage of Ojas Bhagavath, a Math PhD student at the University of Oklahoma."
-sitemap:
-    excludedKinds:
-        - "taxonomy"
-        - "term"

@@ -1,0 +1,58 @@
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>
+    {{ if .Page.IsHome }}
+        {{ .Site.Title }}
+    {{ else }}
+        {{ .Title }} ·
+        {{ .Site.Title }}
+    {{ end }}
+</title>
+
+<meta
+    name="description"
+    content="{{ .Description | default .Site.Params.description | safeHTML }}
+    " />
+
+{{ template "_internal/opengraph.html" . }}
+{{ template "_internal/twitter_cards.html" . }}
+{{ template "_internal/schema.html" . }}
+
+
+<link
+    rel="icon"
+    type="image/png"
+    href="/img/icons/favicon/favicon-96x96.png"
+    sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="/img/icons/favicon/favicon.svg" />
+<link rel="shortcut icon" href="/img/icons/favicon/favicon.ico" />
+<link
+    rel="apple-touch-icon"
+    sizes="180x180"
+    href="/img/icons/favicon/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-title" content="ojasb" />
+<link rel="manifest" href="/img/icons/favicon/site.webmanifest" />
+
+{{ with resources.Get "css/main.css" }}
+    {{ $opts := dict "minify" (not hugo.IsDevelopment) }}
+    {{ with . | css.TailwindCSS $opts }}
+        {{ if hugo.IsDevelopment }}
+            <link rel="stylesheet" href="{{ .RelPermalink }}" />
+        {{ else }}
+            {{ with . | fingerprint }}
+                <link
+                    rel="stylesheet"
+                    href="{{ .RelPermalink }}"
+                    integrity="{{ .Data.Integrity }}"
+                    crossorigin="anonymous" />
+            {{ end }}
+        {{ end }}
+    {{ end }}
+{{ end }}
+
+{{ $themeSwitch := resources.Get "scripts/theme-switch.js" | js.Build (dict "minify" true) | fingerprint }}
+<script
+    src="{{ $themeSwitch.RelPermalink }}"
+    integrity="{{ $themeSwitch.Data.Integrity }}"
+    defer></script>

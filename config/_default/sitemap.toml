@@ -1,0 +1,2 @@
+[sitemap]
+excludedKinds = ["taxonomy", "term"]

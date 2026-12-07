@@ -1,9 +1,18 @@
 {{ define "main" }}
-    <a
-        class="ml-auto flex size-[32px] items-center"
-        href="/docs/ojas_cv.pdf"
-        download="ojas_cv.pdf">
-        {{ partial "svg/download.svg" . }}
-    </a>
+    <div class="mt-10 mb-4 flex items-center border-b-1 border-dotted pb-1.5">
+        <h1 class="text-[2rem] font-bold">
+            {{ .Title }}
+        </h1>
+
+        <a
+            href="/docs/ojas_cv.pdf"
+            download="ojas_cv.pdf"
+            title="Download CV"
+            aria-label="Download CV"
+            class="text-text hover:bg-mauve ml-auto flex size-[32px] items-center justify-center rounded-md hover:text-base">
+            {{ partial "svg/download.svg" . }}
+        </a>
+    </div>
+
     {{ .Content }}
 {{ end }}

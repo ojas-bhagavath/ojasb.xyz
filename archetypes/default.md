@@ -1,6 +1,4 @@
----
-date: "{{ .Date }}"
-title: "{{ replace .File.ContentBaseName '-' ' ' | title }}"
-draft: true
-description:
----
++++
+title = "{{ replace .Name "-" " " | title }}"
+draft = true
++++

@@ -1,0 +1,8 @@
+baseURL = "https://ojasb.xyz/"
+defaultContentLanguage = "en"
+locale = "en-us"
+timeZone = "America/Chicago"
+title = "Ojas Bhagavath"
+enableRobotsTXT = true
+pluralizeListTitles = false
+disableKinds = ["taxonomy", "term"]
